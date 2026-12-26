@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammad Abdullah | Statistics, Data Science and Public Health</title>
+<meta name="description" content="Mohammad Abdullah's research, academic journey and notes on statistics, data science and public health.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<!-- Scroll progress bar -->
+<div class="progress" aria-hidden="true"></div>
+
+<!-- ========== TOP MENU ========== -->
+<header class="nav">
+  <a class="logo" href="#home">Mohammad Abdullah</a>
+  <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links">
+    <a href="#about">About</a><a href="#research">Research</a><a href="#journey">Journey</a><a href="#toolkit">Toolkit</a><a href="#journal">Journal</a><a href="#beyond">Beyond</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ========== HOME: name, headline, buttons and photo ========== -->
+<section id="home" class="hero">
+  <canvas id="dots" aria-hidden="true"></canvas>
+  <div>
+    <p class="mono">Hello, I'm</p>
+    <h1>Mohammad<br>Abdullah.</h1>
+    <p class="headline">Curious by nature. Driven by research.</p>
+    <p class="lead">I explore the space where statistics, data science, and public health meet — turning questions into evidence and data into understanding.</p>
+    <a class="btn solid" href="#research">Explore My Research</a>
+    <a class="btn" href="#about">About Me</a>
+  </div>
+  <div class="portrait">
+    <div class="orbit" aria-hidden="true"></div>
+    <figure>
+      <!-- PHOTO: put your picture at assets/profile.webp (or assets/profile.jpg) -->
+      <img id="photo" src="assets/profile.webp" alt="Portrait of Mohammad Abdullah" width="769" height="1033">
+      <span aria-hidden="true">MA</span>
+    </figure>
+    <div class="float one"><b>Statistics</b>A way to think</div>
+    <div class="float two"><b>Data &amp; Discovery</b>A world to explore</div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ME: introduction and three value cards ========== -->
+<section id="about" class="wrap split">
+  <h2>Learning to ask better questions.</h2>
+  <div class="reveal">
+    <p>I am a Statistics and Data Science graduate from Jahangirnagar University, Bangladesh, with a growing interest in using quantitative methods to understand real-world health and social challenges.</p>
+    <p>I enjoy the process behind meaningful research: asking a clear question, choosing an appropriate method, examining evidence carefully, and communicating what the results actually tell us.</p>
+    <p>This website brings together my research, academic journey, developing skills, new interests, and thoughts beyond the classroom.</p>
+  </div>
+  <div class="grid three full">
+    <article class="card reveal"><i>01</i><h3>Curiosity</h3><p>Keep asking why.</p></article>
+    <article class="card reveal"><i>02</i><h3>Rigor</h3><p>Let evidence lead.</p></article>
+    <article class="card reveal"><i>03</i><h3>Growth</h3><p>Stay open to learning.</p></article>
+  </div>
+</section>
+
+<!-- ========== RESEARCH: featured project and areas of interest ========== -->
+<section id="research" class="dark">
+<div class="wrap">
+  <h2>Research and projects</h2>
+
+  <!-- NEW PROJECT: copy this whole <article class="project">...</article> and edit it -->
+  <article class="project reveal">
+    <div>
+      <p class="status">Independent research project, in progress</p>
+      <h3>Geospatial Hotspots and Determinants of Stage-Specific Maternal Continuum of Care Dropout in Bangladesh</h3>
+      <p class="sub">Evidence from the Bangladesh Demographic and Health Survey 2022.</p>
+      <p>An investigation of where women experience gaps across the maternal continuum of care, using BDHS 2022 data and spatial analytical methods.</p>
+      <ul class="tags"><li>BDHS 2022</li><li>Maternal Health</li><li>Spatial Analysis</li><li>Statistical Modelling</li><li>Public Health</li></ul>
+    </div>
+    <figure>
+      <svg id="hexmap" viewBox="0 0 320 300" role="img" aria-label="Abstract hexagon pattern suggesting spatial clusters"></svg>
+      <figcaption>Illustration only, not study results.</figcaption>
+    </figure>
+  </article>
+
+  <h3 class="minor">Areas of interest</h3>
+  <ul class="interests">
+    <li><b>Biostatistics</b>Methods for health data.</li>
+    <li><b>Epidemiology</b>Who is affected, where and why.</li>
+    <li><b>Statistical Modelling</b>Describing relationships with care.</li>
+    <li><b>Spatial Statistics</b>Patterns across places.</li>
+    <li><b>Public Health Research</b>Evidence that can inform action.</li>
+  </ul>
+</div>
+</section>
+
+<!-- ========== ACADEMIC JOURNEY: timeline ========== -->
+<section id="journey" class="wrap">
+  <h2>Academic journey</h2>
+  <div class="timeline">
+    <details class="reveal" open><summary><i>01</i>Academic Foundation</summary><p>Statistics and Data Science, Jahangirnagar University, Bangladesh.</p></details>
+    <details class="reveal"><summary><i>02</i>Research Experience</summary><p>Maternal Continuum of Care: a BDHS 2022 independent research project.</p></details>
+    <details class="reveal"><summary><i>03</i>Future Direction</summary><p>Biostatistics, Epidemiology, Public Health, and advanced research.</p></details>
+  </div>
+</section>
+
+<!-- ========== SKILLS: scientific toolkit cards ========== -->
+<section id="toolkit" class="wrap">
+  <h2>Skills and scientific toolkit</h2>
+  <!-- Change the symbol, name or level of any skill -->
+  <ul class="grid four skills">
+    <li class="card"><i>β̂</i><b>Stata</b><small>Developing</small></li>
+    <li class="card"><i>&gt;&gt;&gt;</i><b>Python</b><small>Developing</small></li>
+    <li class="card"><i>&lt;-</i><b>R</b><small>Developing</small></li>
+    <li class="card"><i>⑂</i><b>Git and GitHub</b><small>Developing</small></li>
+    <li class="card"><i>⬡</i><b>Spatial Analysis</b><small>Developing</small></li>
+    <li class="card"><i>σ²</i><b>Statistical Methods</b><small>Developing</small></li>
+    <li class="card"><i>x̄</i><b>Data Analysis</b><small>Developing</small></li>
+    <li class="card"><i>ŷ</i><b>Statistical Modelling</b><small>Developing</small></li>
+  </ul>
+</section>
+
+<!-- ========== LEARNING JOURNAL: add your notes here ========== -->
+<section id="journal" class="wrap">
+  <h2>Learning journal</h2>
+  <!-- NEW ENTRY: add a line <li>Your note</li> inside the right list -->
+  <div class="grid three">
+    <details class="card"><summary>What I'm Learning</summary><p>New statistical methods, programming, research techniques, and scientific concepts.</p><ul><li>Add your first entry.</li></ul></details>
+    <details class="card"><summary>Research Ideas</summary><p>Interesting research questions, possible topics, and future research directions.</p><ul><li>Add your first entry.</li></ul></details>
+    <details class="card"><summary>Papers &amp; Knowledge</summary><p>Research papers, scientific articles, and important concepts I am exploring.</p><ul><li>Add your first entry.</li></ul></details>
+  </div>
+</section>
+
+<!-- ========== BEYOND ACADEMICS: personal side ========== -->
+<section id="beyond" class="soft">
+<div class="wrap">
+  <h2>Beyond Academics</h2>
+  <p class="lead">A quieter page of the notebook, for life outside research.</p>
+  <!-- Replace each [bracketed] placeholder with your own words -->
+  <div class="notes">
+    <article class="reveal"><h3>Personal interests</h3><p>[Something you enjoy, and why]</p></article>
+    <article class="reveal"><h3>Life experiences</h3><p>[A moment that taught you something]</p></article>
+    <article class="reveal"><h3>Reflections</h3><p>[A thought you keep returning to]</p></article>
+    <article class="reveal"><h3>Books and reading</h3><p>[A book, and what stayed with you]</p></article>
+    <article class="reveal"><h3>New discoveries</h3><p>[Something new you found recently]</p></article>
+    <article class="reveal"><h3>Creativity and thoughts</h3><p>[Something you made or wondered about]</p></article>
+  </div>
+</div>
+</section>
+
+<!-- ========== CONTACT: links are set in script.js ========== -->
+<section id="contact" class="dark contact">
+  <h2>Let's stay curious.</h2>
+  <p>If you are interested in research, statistics, public health, or exchanging ideas, I'd be glad to connect.</p>
+  <!-- Add your addresses at the top of script.js -->
+  <a class="btn" data-link="github">GitHub</a>
+  <a class="btn" data-link="email">Email</a>
+  <a class="btn" data-link="linkedin">LinkedIn</a>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
